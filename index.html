@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkyCast</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>SkyCast</h1>
+    <label for="city">City name</label>
+    <div class="search">
+      <input id="city" type="text" placeholder="e.g. Colombo">
+      <button id="search" type="button">Search</button>
+    </div>
+    <p id="status" role="status"></p>
+
+    <section class="card">
+      <h2>Current weather</h2>
+      <p>City: <span id="location">—</span></p>
+      <p>Temperature: <span id="temperature">—</span></p>
+      <p>Wind speed: <span id="wind">—</span></p>
+      <p>Condition: <span id="condition">—</span></p>
+    </section>
+
+    <h2>5-day forecast</h2>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Date</th>
+            <th scope="col">Condition</th>
+            <th scope="col">Max °C</th>
+            <th scope="col">Min °C</th>
+            <th scope="col">Precipitation (mm)</th>
+          </tr>
+        </thead>
+        <tbody id="forecast"></tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>

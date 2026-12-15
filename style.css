@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+main {
+  max-width: 680px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.search {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+input, button {
+  font: inherit;
+  padding: 8px;
+}
+
+input { flex: 1; min-width: 0; }
+button { background: #245a8d; color: white; border: 0; border-radius: 4px; }
+button:disabled { opacity: 0.6; }
+
+.card {
+  padding: 16px;
+  background: #f5f7fa;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.card h2 { margin-top: 0; }
+.card p { margin: 8px 0; }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 8px; border: 1px solid #ccc; text-align: left; }
+th { background: #f5f7fa; }
